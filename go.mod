@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/go-images/heif v0.1.0
 	github.com/go-odf/odf v0.11.0
-	github.com/go-ooxml/ooxml v0.9.0
+	github.com/go-ooxml/ooxml v0.9.1
 	github.com/go-ooxml/opc v0.2.1
 	github.com/go-opentype/opentype v0.27.0
 	github.com/go-pdfkit/document v0.2.0
