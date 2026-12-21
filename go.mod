@@ -9,9 +9,9 @@ require (
 	github.com/go-ooxml/opc v0.2.1
 	github.com/go-opentype/opentype v0.27.0
 	github.com/go-pdfkit/document v0.2.0
-	github.com/go-pdfkit/extract v0.11.1
+	github.com/go-pdfkit/extract v0.12.0
 	github.com/go-pdfkit/pdfkit v0.28.0
-	github.com/go-pdfkit/reader v0.22.0
+	github.com/go-pdfkit/reader v0.23.0
 	github.com/go-richdoc/data v0.5.0
 	github.com/go-richdoc/email v0.4.0
 	github.com/go-richdoc/epub v0.5.0
@@ -46,7 +46,7 @@ require (
 	github.com/go-images/png v0.2.0 // indirect
 	github.com/go-opentype/fonts v0.14.0 // indirect
 	github.com/go-pdfkit/html2pdf v0.4.1 // indirect
-	github.com/go-pdfkit/pdffont v0.4.0 // indirect
+	github.com/go-pdfkit/pdffont v0.5.0 // indirect
 	github.com/go-simd/highway v0.0.14 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
 	github.com/go-videodsp/kernels v0.21.0 // indirect
