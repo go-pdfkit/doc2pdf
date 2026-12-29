@@ -9,8 +9,8 @@ require (
 	github.com/go-ooxml/opc v0.2.1
 	github.com/go-opentype/opentype v0.27.0
 	github.com/go-pdfkit/document v0.2.0
-	github.com/go-pdfkit/extract v0.13.0
-	github.com/go-pdfkit/pdfkit v0.28.0
+	github.com/go-pdfkit/extract v0.13.2
+	github.com/go-pdfkit/pdfkit v0.28.1
 	github.com/go-pdfkit/reader v0.24.1
 	github.com/go-richdoc/data v0.5.0
 	github.com/go-richdoc/email v0.4.0
@@ -37,7 +37,7 @@ require (
 	github.com/go-avkit/h265 v0.24.2 // indirect
 	github.com/go-browserhttp/browserhttp v0.2.0 // indirect
 	github.com/go-docutils/docutils v0.141.1 // indirect
-	github.com/go-gfx/gfx v0.41.0 // indirect
+	github.com/go-gfx/gfx v0.45.0 // indirect
 	github.com/go-gfx/oksvg v0.2.0 // indirect
 	github.com/go-images/gif v0.2.0 // indirect
 	github.com/go-images/images v0.3.0 // indirect
@@ -46,13 +46,15 @@ require (
 	github.com/go-images/png v0.2.0 // indirect
 	github.com/go-opentype/fonts v0.14.0 // indirect
 	github.com/go-pdfkit/html2pdf v0.4.1 // indirect
-	github.com/go-pdfkit/pdffont v0.5.0 // indirect
+	github.com/go-pdfkit/pdffont v0.6.0 // indirect
+	github.com/go-simd/boxfilter v0.2.0 // indirect
+	github.com/go-simd/floats v0.44.0 // indirect
 	github.com/go-simd/highway v0.0.14 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
 	github.com/go-videodsp/kernels v0.21.0 // indirect
 	github.com/go-webengine/engine v0.18.1 // indirect
 	github.com/go-webengine/esbuildsandbox v0.1.0 // indirect
-	github.com/go-widgets/painter v0.17.1 // indirect
+	github.com/go-widgets/painter v0.22.0 // indirect
 	github.com/google/pprof v0.0.0-20240727154555-813a5fbdbec8 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/klauspost/compress v1.18.7 // indirect
